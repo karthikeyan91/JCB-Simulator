@@ -1,0 +1,6 @@
+{
+  "name": "JCB Iron Works",
+  "description": "Articulated JCB excavator physics game with 5 distinct heavy construction stages: quarry excavation, precision pipeline trenching, demolition, mountain landslide rescue, and night mega-dam construction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
